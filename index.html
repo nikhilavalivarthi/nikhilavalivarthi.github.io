@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Nikhila Valivarthi — Data Scientist</title>
+
+<script>
+/* ============================================================
+   ✏️  YOUR CONTENT — EDIT THIS SECTION TO UPDATE YOUR SITE
+   ============================================================
+   No coding knowledge needed. Just update the text below.
+   Save the file and refresh your browser to see changes.
+   ============================================================ */
+
+const DATA = {
+
+  /* ── PERSONAL INFO ── */
+  name:       "Nikhila Valivarthi",
+  title:      "Senior Data Scientist",
+  tagline:    "I turn messy data into decisions that drive growth.",
+  bio:        "Analytics and Data Science professional with 6+ years of experience in growth, product, customer, and business analytics. I specialize in building churn models, designing A/B experiments, developing customer segmentation frameworks, and helping cross-functional teams make confident, data-backed decisions.\n\nI hold a Master's in Computer Engineering (AI/ML specialization) from the University of Waterloo with a 4.0 GPA. Currently a Senior Data Scientist at LotusFlare in Toronto, where I lead analytics initiatives across product, marketing, and business teams.\n\nThis site is where I write, share, and document what I learn. If something resonates — or you're looking to work together — I'd love to hear from you.",
+  location:   "Toronto, ON, Canada",
+  email:      "nikhilavalivarthi@gmail.com",
+  linkedin:   "https://linkedin.com/in/nikhilavalivarthi",  /* ← update with your real URL */
+  github:     "https://github.com/nikhilavalivarthi",       /* ← update with your real URL */
+  medium:     "",   /* ← paste your Medium profile URL when you have one */
+  quora:      "",   /* ← paste your Quora profile URL when you have one */
+  resume:     "",   /* ← paste a Google Drive or Dropbox link to your resume PDF */
+
+  /* ── WRITING / BLOG POSTS ──
+     Add your Medium, Quora, or any other posts here.
+     platform: "Medium" | "Quora" | "LinkedIn" | "Personal"
+     Just copy-paste a new block for each post.           */
+  posts: [
+    {
+      title:    "Why most A/B tests are designed to fail",
+      excerpt:  "After running experiments across 5+ product and marketing initiatives, I've seen the same mistakes over and over. Here's what teams get wrong before they even launch the test.",
+      platform: "Medium",
+      url:      "",        /* ← paste your Medium post URL here */
+      date:     "Coming soon",
+      tag:      "Experimentation"
+    },
+    {
+      title:    "What churn models miss — and what to do about it",
+      excerpt:  "Churn prediction is well-understood. Churn prevention is much harder. Here's what I've learned building both at LotusFlare.",
+      platform: "Medium",
+      url:      "",
+      date:     "Coming soon",
+      tag:      "Data Science"
+    },
+    {
+      title:    "How I cut manual reporting effort by 35% with Python",
+      excerpt:  "The boring stuff kills analyst productivity. Here's the exact workflow I built to automate recurring performance reporting and get time back for the real work.",
+      platform: "Medium",
+      url:      "",
+      date:     "Coming soon",
+      tag:      "Python"
+    },
+    {
+      title:    "How to define a KPI that people actually use",
+      excerpt:  "Most KPIs get created and ignored. Partnering with product and marketing teams for years has taught me what makes a metric actually stick.",
+      platform: "Quora",
+      url:      "",
+      date:     "Coming soon",
+      tag:      "Analytics"
+    },
+    {
+      title:    "Customer lifetime value for people who aren't finance",
+      excerpt:  "LTV is one of the most misunderstood metrics in product analytics. A plain-English breakdown of what it means and how to model it without a finance degree.",
+      platform: "LinkedIn",
+      url:      "",
+      date:     "Coming soon",
+      tag:      "Growth"
+    }
+  ],
+
+  /* ── PROJECTS ──
+     Add side projects, tools, models, dashboards you've built. */
+  projects: [
+    {
+      name:    "Customer Churn Prediction System",
+      desc:    "Built an end-to-end churn prediction pipeline using classification models (XGBoost, Logistic Regression) trained on subscriber behavior data. Integrated with business dashboards to surface at-risk segments weekly.",
+      tags:    ["Python", "XGBoost", "SQL", "Tableau"],
+      link:    ""   /* ← GitHub or demo link */
+    },
+    {
+      name:    "A/B Testing Framework",
+      desc:    "Designed a reusable experimentation framework for product and marketing teams — covering experiment design, sample size calculation, statistical significance testing, and automated result reporting.",
+      tags:    ["Python", "Statistics", "SQL", "Databricks"],
+      link:    ""
+    },
+    {
+      name:    "Analytics Workflow Automation",
+      desc:    "Automated recurring SQL + Python reporting workflows, reducing manual analyst effort by 35%. Built modular scripts for performance measurement across acquisition, engagement, and retention KPIs.",
+      tags:    ["Python", "SQL", "AWS", "PySpark"],
+      link:    ""
+    },
+    {
+      name:    "Customer Segmentation Engine",
+      desc:    "Developed a multi-dimensional segmentation model using behavioral and demographic signals to identify high-value customer cohorts. Used to inform targeting strategies across marketing campaigns.",
+      tags:    ["Python", "Clustering", "AWS QuickSight", "SQL"],
+      link:    ""
+    }
+  ],
+
+  /* ── EXPERIENCE ── */
+  experience: [
+    {
+      role:    "Senior Data Scientist",
+      company: "LotusFlare",
+      location:"Toronto, Canada",
+      period:  "Mar 2026 – Present",
+      bullets: [
+        "Lead cross-functional analytics initiatives, translating customer and business data into growth strategies and strategic recommendations.",
+        "Partner with Product, Marketing, and Business leadership to define KPIs, evaluate opportunities, and assess performance trends.",
+        "Lead experimentation frameworks across 5+ product and marketing initiatives, informing prioritization and business decisions.",
+        "Analyze customer behavior and segment performance to identify targeting opportunities and growth drivers.",
+        "Mentor junior analysts and data scientists in analytical problem-solving, experimentation, and stakeholder communication.",
+        "Drive AI-assisted analytics solutions to improve insight accessibility and analytical efficiency."
+      ]
+    },
+    {
+      role:    "Data Scientist — Growth & Product Analytics",
+      company: "LotusFlare",
+      location:"Toronto, Canada",
+      period:  "Feb 2022 – Feb 2026",
+      bullets: [
+        "Delivered customer analytics to identify growth opportunities across acquisition, engagement, retention, and revenue.",
+        "Built churn, segmentation, and LTV models to identify high-value customers and inform targeted growth strategies.",
+        "Designed and analyzed A/B tests for product and marketing initiatives, measuring impact and informing prioritization.",
+        "Automated Python and SQL analytics workflows, reducing manual reporting effort by 35% and accelerating performance measurement.",
+        "Analyzed pricing, retention, engagement, and customer performance to identify opportunities and recommend growth strategies.",
+        "Built Tableau dashboards to monitor business performance, customer trends, and campaign outcomes.",
+        "Partnered with Product, Marketing, and Business teams to translate business questions into KPIs, insights, and actionable recommendations."
+      ]
+    },
+    {
+      role:    "Data Analyst",
+      company: "Cloudedz",
+      location:"India",
+      period:  "Apr 2018 – Mar 2020",
+      bullets: [
+        "Developed SQL scripts and automated data pipelines integrating multiple data sources for scalable business reporting.",
+        "Built KPI dashboards and Tableau scorecards enabling leadership to monitor growth, operational performance, and campaign outcomes.",
+        "Partnered with business stakeholders to translate requirements into analytical solutions and actionable recommendations.",
+        "Improved reporting efficiency by 20% through automation and standardized dashboard design."
+      ]
+    }
+  ],
+
+  /* ── SKILLS ── */
+  skills: [
+    { category: "Growth & Customer Analytics", items: ["Customer Acquisition", "Churn Analysis", "Retention Analytics", "Lifetime Value (LTV)", "Segmentation", "Revenue Optimization", "Engagement Analytics"] },
+    { category: "Experimentation",             items: ["A/B Testing", "Experiment Design", "Hypothesis Testing", "Statistical Inference", "Cohort Analysis"] },
+    { category: "Business & BI",               items: ["KPI Development", "Executive Reporting", "Data Storytelling", "Performance Measurement", "Opportunity Sizing", "Trend Analysis"] },
+    { category: "Data & Tools",                items: ["Advanced SQL", "Python", "PySpark", "Tableau", "AWS QuickSight", "Databricks", "Excel"] },
+    { category: "ML & AI",                     items: ["Predictive Modeling", "Regression", "Classification", "Feature Engineering", "Applied AI", "LLM Applications"] },
+    { category: "Cloud & Workflow",            items: ["AWS", "Azure ML Studio", "Git", "JIRA", "Confluence"] }
+  ],
+
+  /* ── EDUCATION ── */
+  education: [
+    {
+      degree:  "M.Eng. Computer Engineering — AI & Machine Learning",
+      school:  "University of Waterloo",
+      location:"Ontario, Canada",
+      period:  "Sep 2020 – Dec 2021",
+      gpa:     "4.0 / 4.0"
+    },
+    {
+      degree:  "B.Tech. Computer Science Engineering",
+      school:  "PVP Siddhartha Institute of Technology",
+      location:"Andhra Pradesh, India",
+      period:  "Sep 2014 – Apr 2018",
+      gpa:     "3.9 / 4.0"
+    }
+  ],
+
+  /* ── CERTIFICATIONS ── */
+  certifications: [
+    { name: "Business & Entrepreneurial Studies", issuer: "Conrad School, University of Waterloo", grade: "A+" },
+    { name: "Statistics for Data Science Professionals", issuer: "Edureka", grade: "" },
+    { name: "Python for Data Science Professionals", issuer: "Edureka", grade: "" },
+    { name: "Designing and Implementing Big Data Analytics Solutions", issuer: "Mapping Skills", grade: "" }
+  ],
+
+  /* ── TESTIMONIALS ──
+     Paste LinkedIn recommendations or colleague quotes here.
+     Leave `photo` empty ("") if you don't have a photo URL.  */
+  testimonials: [
+    {
+      quote:  "Nikhila has an exceptional ability to take complex data and turn it into a story that every stakeholder — technical or not — can act on. She's one of the most thorough and thoughtful analysts I've worked with.",
+      name:   "Add a real recommendation here",
+      role:   "e.g. Director of Product, LotusFlare",
+      photo:  ""  /* ← URL to their photo (optional) */
+    },
+    {
+      quote:  "What sets Nikhila apart is her instinct for asking the right question before diving into the data. She doesn't just answer what you asked — she tells you what you should have asked.",
+      name:   "Add another recommendation here",
+      role:   "e.g. VP Marketing, LotusFlare",
+      photo:  ""
+    },
+    {
+      quote:  "Nikhila built our A/B testing framework from scratch and trained the whole product team on how to use it. She made experimentation a habit, not a one-off exercise.",
+      name:   "Add a third recommendation here",
+      role:   "e.g. Head of Data, LotusFlare",
+      photo:  ""
+    }
+  ]
+
+};
+/* ============================================================
+   END OF CONTENT — don't edit below this line
+   ============================================================ */
+</script>
+
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --bg: #fafaf9;
+    --text: #111827;
+    --muted: #6b7280;
+    --subtle: #9ca3af;
+    --accent: #2563eb;
+    --accent-hover: #1d4ed8;
+    --accent-light: #eff6ff;
+    --border: #e5e7eb;
+    --card: #ffffff;
+    --serif: Georgia, 'Times New Roman', serif;
+    --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --radius: 10px;
+  }
+  body { font-family: var(--sans); background: var(--bg); color: var(--text); line-height: 1.6; }
+
+  /* ── NAV ── */
+  nav {
+    position: sticky; top: 0;
+    background: rgba(250,250,249,0.92);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+    z-index: 200;
+  }
+  .nav-inner {
+    max-width: 900px; margin: 0 auto; padding: 0 24px;
+    height: 58px; display: flex; align-items: center; justify-content: space-between;
+  }
+  .nav-logo { font-weight: 700; font-size: 1rem; color: var(--text); text-decoration: none; letter-spacing: -0.02em; }
+  .nav-links { display: flex; gap: 24px; list-style: none; }
+  .nav-links a { text-decoration: none; color: var(--muted); font-size: 0.875rem; transition: color .15s; }
+  .nav-links a:hover { color: var(--text); }
+  .nav-cta {
+    background: var(--accent); color: #fff !important;
+    padding: 6px 16px; border-radius: 6px; font-weight: 500 !important;
+    transition: background .15s !important;
+  }
+  .nav-cta:hover { background: var(--accent-hover) !important; color: #fff !important; }
+
+  /* ── LAYOUT ── */
+  .wrap { max-width: 900px; margin: 0 auto; padding: 0 24px; }
+  section { padding: 72px 0 0; }
+  .section-label {
+    font-size: 0.72rem; font-weight: 700; text-transform: uppercase;
+    letter-spacing: 0.1em; color: var(--accent); margin-bottom: 10px;
+  }
+  .section-title {
+    font-family: var(--serif); font-size: 1.75rem; font-weight: 400;
+    letter-spacing: -0.02em; margin-bottom: 36px;
+  }
+
+  /* ── HERO ── */
+  .hero {
+    padding: 80px 0 72px;
+    border-bottom: 1px solid var(--border);
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 40px;
+    align-items: center;
+  }
+  .hero-badge {
+    display: inline-flex; align-items: center; gap: 6px;
+    background: var(--accent-light); color: var(--accent);
+    font-size: 0.78rem; font-weight: 600; padding: 4px 12px;
+    border-radius: 20px; margin-bottom: 20px;
+  }
+  .hero-badge::before { content: '●'; font-size: 0.5rem; }
+  .hero h1 {
+    font-family: var(--serif);
+    font-size: clamp(2.2rem, 5vw, 3.2rem);
+    font-weight: 400; line-height: 1.15;
+    letter-spacing: -0.03em; margin-bottom: 20px;
+  }
+  .hero h1 em { font-style: italic; color: var(--accent); }
+  .hero-bio { font-size: 1rem; color: var(--muted); max-width: 520px; line-height: 1.8; margin-bottom: 32px; }
+  .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; }
+  .btn { display: inline-flex; align-items: center; gap: 7px; padding: 11px 22px; border-radius: 7px; font-size: 0.9rem; font-weight: 500; text-decoration: none; transition: all .15s; }
+  .btn-solid { background: var(--accent); color: #fff; }
+  .btn-solid:hover { background: var(--accent-hover); }
+  .btn-outline { border: 1px solid var(--border); color: var(--text); background: var(--card); }
+  .btn-outline:hover { border-color: var(--accent); color: var(--accent); }
+  .hero-avatar {
+    width: 120px; height: 120px; border-radius: 50%;
+    background: linear-gradient(135deg, #dbeafe 0%, #bfdbfe 100%);
+    display: flex; align-items: center; justify-content: center;
+    font-family: var(--serif); font-size: 2.5rem; color: var(--accent);
+    flex-shrink: 0;
+    border: 3px solid var(--border);
+  }
+
+  /* ── TAGS ── */
+  .tag {
+    display: inline-block; background: #f3f4f6; color: #374151;
+    font-size: 0.72rem; padding: 3px 9px; border-radius: 4px;
+    font-weight: 500; text-transform: uppercase; letter-spacing: 0.05em;
+  }
+  .tag-accent { background: var(--accent-light); color: var(--accent); }
+  .tag-medium { background: #fef3c7; color: #92400e; }
+  .tag-quora  { background: #fee2e2; color: #991b1b; }
+  .tag-linkedin { background: #dbeafe; color: #1e40af; }
+  .tag-personal { background: #f0fdf4; color: #166534; }
+
+  /* ── WRITING ── */
+  .posts-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .post-card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 24px;
+    text-decoration: none; color: inherit;
+    display: flex; flex-direction: column; gap: 10px;
+    transition: box-shadow .2s, transform .2s;
+  }
+  .post-card:hover { box-shadow: 0 6px 24px rgba(0,0,0,0.08); transform: translateY(-2px); }
+  .post-card-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+  .post-title { font-size: 1rem; font-weight: 600; line-height: 1.4; flex: 1; }
+  .post-excerpt { font-size: 0.875rem; color: var(--muted); line-height: 1.65; flex: 1; }
+  .post-footer { display: flex; justify-content: space-between; align-items: center; margin-top: auto; }
+  .post-date { font-size: 0.78rem; color: var(--subtle); }
+  .post-arrow { font-size: 0.9rem; color: var(--accent); }
+  .post-card.coming-soon { opacity: 0.7; cursor: default; }
+  .post-card.coming-soon:hover { transform: none; box-shadow: none; }
+
+  /* ── EXPERIENCE ── */
+  .exp-list { display: flex; flex-direction: column; }
+  .exp-item {
+    display: grid; grid-template-columns: 180px 1fr;
+    gap: 0 32px; padding: 28px 0; border-bottom: 1px solid var(--border);
+  }
+  .exp-item:first-child { border-top: 1px solid var(--border); }
+  .exp-left {}
+  .exp-period { font-size: 0.8rem; color: var(--muted); line-height: 1.5; }
+  .exp-company { font-size: 0.85rem; color: var(--accent); font-weight: 600; margin-top: 4px; }
+  .exp-location { font-size: 0.78rem; color: var(--subtle); margin-top: 2px; }
+  .exp-right {}
+  .exp-role { font-size: 1rem; font-weight: 700; margin-bottom: 12px; }
+  .exp-bullets { list-style: none; display: flex; flex-direction: column; gap: 7px; }
+  .exp-bullets li { font-size: 0.875rem; color: var(--muted); padding-left: 14px; position: relative; line-height: 1.55; }
+  .exp-bullets li::before { content: '–'; position: absolute; left: 0; color: var(--accent); }
+
+  /* ── SKILLS ── */
+  .skills-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .skill-card { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px; }
+  .skill-card-title { font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); margin-bottom: 12px; }
+  .skill-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+  .skill-tag { background: #f3f4f6; color: var(--text); font-size: 0.78rem; padding: 4px 10px; border-radius: 5px; }
+
+  /* ── PROJECTS ── */
+  .projects-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .project-card { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 24px; }
+  .project-name { font-size: 1rem; font-weight: 700; margin-bottom: 8px; }
+  .project-desc { font-size: 0.875rem; color: var(--muted); line-height: 1.65; margin-bottom: 14px; }
+  .project-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+  .project-link { font-size: 0.82rem; color: var(--accent); text-decoration: none; }
+  .project-link:hover { text-decoration: underline; }
+
+  /* ── EDUCATION & CERTS ── */
+  .edu-certs { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
+  .edu-list, .cert-list { display: flex; flex-direction: column; gap: 0; }
+  .edu-item, .cert-item { padding: 18px 0; border-bottom: 1px solid var(--border); }
+  .edu-item:first-child, .cert-item:first-child { border-top: 1px solid var(--border); }
+  .edu-degree { font-weight: 600; font-size: 0.9rem; line-height: 1.4; margin-bottom: 4px; }
+  .edu-school { font-size: 0.85rem; color: var(--accent); margin-bottom: 3px; }
+  .edu-meta { font-size: 0.78rem; color: var(--muted); }
+  .cert-name { font-weight: 600; font-size: 0.875rem; margin-bottom: 3px; }
+  .cert-issuer { font-size: 0.8rem; color: var(--muted); }
+  .cert-grade { display: inline-block; background: #dcfce7; color: #166534; font-size: 0.72rem; padding: 1px 7px; border-radius: 4px; font-weight: 600; margin-top: 4px; }
+
+  /* ── TESTIMONIALS ── */
+  .testimonials-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .testi-card { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 24px; display: flex; flex-direction: column; gap: 16px; }
+  .testi-quote { font-size: 0.9rem; color: var(--muted); line-height: 1.7; font-style: italic; position: relative; }
+  .testi-quote::before { content: '\201C'; font-family: var(--serif); font-size: 2rem; color: var(--accent); line-height: 0; vertical-align: -0.5rem; margin-right: 2px; }
+  .testi-author { display: flex; align-items: center; gap: 10px; margin-top: auto; }
+  .testi-avatar {
+    width: 36px; height: 36px; border-radius: 50%;
+    background: var(--accent-light); color: var(--accent);
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700; font-size: 0.8rem; flex-shrink: 0;
+  }
+  .testi-name { font-size: 0.85rem; font-weight: 600; }
+  .testi-role { font-size: 0.78rem; color: var(--muted); }
+
+  /* ── CONTACT ── */
+  .contact-band {
+    background: var(--text); color: #fff;
+    margin-top: 80px; padding: 64px 24px; text-align: center;
+  }
+  .contact-band h2 { font-family: var(--serif); font-size: 2rem; font-weight: 400; margin-bottom: 12px; }
+  .contact-band p { color: #9ca3af; font-size: 1rem; margin-bottom: 32px; }
+  .contact-links { display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; }
+  .contact-link {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 10px 22px; border-radius: 7px; font-size: 0.9rem; font-weight: 500;
+    text-decoration: none; transition: all .15s;
+  }
+  .cl-email { background: var(--accent); color: #fff; }
+  .cl-email:hover { background: var(--accent-hover); }
+  .cl-outline { border: 1px solid #374151; color: #d1d5db; }
+  .cl-outline:hover { border-color: #6b7280; color: #fff; }
+
+  /* ── FOOTER ── */
+  footer { border-top: 1px solid var(--border); padding: 28px 24px; }
+  .footer-inner { max-width: 900px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
+  .footer-copy { font-size: 0.82rem; color: var(--muted); }
+  .footer-note { font-size: 0.78rem; color: var(--subtle); }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 720px) {
+    .hero { grid-template-columns: 1fr; }
+    .hero-avatar { display: none; }
+    .posts-grid, .projects-grid, .edu-certs { grid-template-columns: 1fr; }
+    .skills-grid { grid-template-columns: 1fr 1fr; }
+    .testimonials-grid { grid-template-columns: 1fr; }
+    .exp-item { grid-template-columns: 1fr; gap: 4px; }
+    .exp-left { display: flex; gap: 10px; align-items: baseline; }
+    .nav-links .hide-mobile { display: none; }
+  }
+  @media (max-width: 480px) {
+    .skills-grid { grid-template-columns: 1fr; }
+    .hero-stats { gap: 20px; }
+    .nav-links { gap: 14px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV (built by JS) -->
+<nav><div class="nav-inner">
+  <a class="nav-logo" id="nav-logo" href="#">—</a>
+  <ul class="nav-links">
+    <li><a href="#writing">Writing</a></li>
+    <li class="hide-mobile"><a href="#experience">Experience</a></li>
+    <li class="hide-mobile"><a href="#projects">Projects</a></li>
+    <li class="hide-mobile"><a href="#skills">Skills</a></li>
+    <li><a href="#contact" class="nav-cta">Contact</a></li>
+  </ul>
+</div></nav>
+
+<!-- HERO -->
+<div class="wrap">
+<div class="hero" id="hero-section">
+  <div>
+    <div class="hero-badge" id="hero-badge">—</div>
+    <h1 id="hero-h1">—</h1>
+    <p class="hero-bio" id="hero-bio">—</p>
+    <div class="hero-actions" id="hero-actions">—</div>
+  </div>
+  <div class="hero-avatar" id="hero-avatar">NV</div>
+</div>
+</div>
+
+<!-- WRITING -->
+<div class="wrap">
+<section id="writing">
+  <div class="section-label">Writing</div>
+  <div class="section-title">Posts & publications</div>
+  <div class="posts-grid" id="posts-grid">—</div>
+  <p style="margin-top:20px; font-size:0.85rem; color:var(--muted);">
+    Posts are published on <span id="blog-links">—</span>. Add links in the DATA block at the top of this file to connect them here.
+  </p>
+</section>
+</div>
+
+<!-- EXPERIENCE -->
+<div class="wrap">
+<section id="experience">
+  <div class="section-label">Career</div>
+  <div class="section-title">Work experience</div>
+  <div class="exp-list" id="exp-list">—</div>
+</section>
+</div>
+
+<!-- PROJECTS -->
+<div class="wrap">
+<section id="projects">
+  <div class="section-label">Work</div>
+  <div class="section-title">Projects & tools</div>
+  <div class="projects-grid" id="projects-grid">—</div>
+</section>
+</div>
+
+<!-- SKILLS -->
+<div class="wrap">
+<section id="skills">
+  <div class="section-label">Expertise</div>
+  <div class="section-title">Skills & technologies</div>
+  <div class="skills-grid" id="skills-grid">—</div>
+</section>
+</div>
+
+<!-- EDUCATION + CERTS -->
+<div class="wrap">
+<section id="education">
+  <div class="section-label">Background</div>
+  <div class="section-title">Education & certifications</div>
+  <div class="edu-certs">
+    <div>
+      <div style="font-size:0.82rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-bottom:4px;">Degrees</div>
+      <div class="edu-list" id="edu-list">—</div>
+    </div>
+    <div>
+      <div style="font-size:0.82rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-bottom:4px;">Certifications</div>
+      <div class="cert-list" id="cert-list">—</div>
+    </div>
+  </div>
+</section>
+</div>
+
+
+<!-- CONTACT -->
+<div class="contact-band" id="contact">
+  <h2 id="contact-h2">Let's work together</h2>
+  <p>Open to senior data science, analytics, and ML roles. Based in Toronto — available for remote and hybrid.</p>
+  <div class="contact-links" id="contact-links">—</div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <span class="footer-copy" id="footer-copy">—</span>
+    <span class="footer-note">✏️ To update this site, edit the DATA block at the top of index.html</span>
+  </div>
+</footer>
+
+<script>
+/* ── BUILD THE PAGE FROM DATA ── */
+
+const $ = id => document.getElementById(id);
+
+function tag(cls, text) {
+  const platformClass = { Medium: 'tag-medium', Quora: 'tag-quora', LinkedIn: 'tag-linkedin', Personal: 'tag-personal' };
+  return `<span class="tag ${platformClass[text] || ''}">${text}</span>`;
+}
+
+function svgIcon(name) {
+  const icons = {
+    email:    `<svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>`,
+    linkedin: `<svg width="15" height="15" fill="currentColor" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>`,
+    github:   `<svg width="15" height="15" fill="currentColor" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>`,
+    medium:   `<svg width="15" height="15" fill="currentColor" viewBox="0 0 24 24"><path d="M13.54 12a6.8 6.8 0 0 1-6.77 6.82A6.8 6.8 0 0 1 0 12a6.8 6.8 0 0 1 6.77-6.82A6.8 6.8 0 0 1 13.54 12zM20.96 12c0 3.54-1.51 6.42-3.38 6.42-1.87 0-3.39-2.88-3.39-6.42s1.52-6.42 3.39-6.42 3.38 2.88 3.38 6.42M24 12c0 3.17-.53 5.75-1.19 5.75-.66 0-1.19-2.58-1.19-5.75s.53-5.75 1.19-5.75C23.47 6.25 24 8.83 24 12z"/></svg>`,
+    resume:   `<svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>`,
+    arrow:    `<svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></svg>`
+  };
+  return icons[name] || '';
+}
+
+/* NAV logo */
+$('nav-logo').textContent = DATA.name;
+
+/* HERO */
+$('hero-badge').innerHTML = `<span style="width:6px;height:6px;border-radius:50%;background:var(--accent);display:inline-block"></span>${DATA.title} · ${DATA.location}`;
+$('hero-h1').innerHTML = DATA.tagline.replace(/(data|decisions|growth)/gi, m => `<em>${m}</em>`);
+$('hero-bio').textContent = DATA.bio.split('\n\n')[0];
+
+let actions = `<a class="btn btn-solid" href="#writing">${svgIcon('medium')} Read my writing</a>`;
+actions += `<a class="btn btn-outline" href="mailto:${DATA.email}">${svgIcon('email')} Email me</a>`;
+if (DATA.resume) actions += `<a class="btn btn-outline" href="${DATA.resume}" target="_blank">${svgIcon('resume')} Resume</a>`;
+$('hero-actions').innerHTML = actions;
+
+/* WRITING */
+const postsHTML = DATA.posts.map(p => {
+  const hasLink = p.url && p.url.trim() !== '';
+  const cs = hasLink ? '' : ' coming-soon';
+  const href = hasLink ? p.url : '#writing';
+  const target = hasLink ? ' target="_blank" rel="noopener"' : '';
+  return `<a class="post-card${cs}" href="${href}"${target}>
+    <div class="post-card-top">
+      <div class="post-title">${p.title}</div>
+      ${tag('', p.platform)}
+    </div>
+    <div class="post-excerpt">${p.excerpt}</div>
+    <div class="post-footer">
+      <span class="post-date">${p.date}${p.tag ? ` · ${p.tag}` : ''}</span>
+      <span class="post-arrow">${hasLink ? svgIcon('arrow') : '✦'}</span>
+    </div>
+  </a>`;
+}).join('');
+$('posts-grid').innerHTML = postsHTML;
+
+const platforms = [...new Set(DATA.posts.map(p => p.platform))];
+const blogLinksHTML = platforms.map(p => {
+  const key = p.toLowerCase();
+  const url = DATA[key] || '';
+  return url ? `<a href="${url}" target="_blank" style="color:var(--accent)">${p}</a>` : `<strong>${p}</strong>`;
+}).join(', ');
+$('blog-links').innerHTML = blogLinksHTML;
+
+/* EXPERIENCE */
+$('exp-list').innerHTML = DATA.experience.map(e => `
+  <div class="exp-item">
+    <div class="exp-left">
+      <div class="exp-period">${e.period}</div>
+      <div class="exp-company">${e.company}</div>
+      <div class="exp-location">${e.location}</div>
+    </div>
+    <div class="exp-right">
+      <div class="exp-role">${e.role}</div>
+      <ul class="exp-bullets">${e.bullets.map(b => `<li>${b}</li>`).join('')}</ul>
+    </div>
+  </div>`).join('');
+
+/* PROJECTS */
+$('projects-grid').innerHTML = DATA.projects.map(p => `
+  <div class="project-card">
+    <div class="project-name">${p.name}</div>
+    <div class="project-desc">${p.desc}</div>
+    <div class="project-tags">${p.tags.map(t => `<span class="skill-tag">${t}</span>`).join('')}</div>
+    ${p.link ? `<a class="project-link" href="${p.link}" target="_blank">View project ${svgIcon('arrow')}</a>` : `<span style="font-size:0.78rem;color:var(--subtle)">Link coming soon</span>`}
+  </div>`).join('');
+
+/* SKILLS */
+$('skills-grid').innerHTML = DATA.skills.map(s => `
+  <div class="skill-card">
+    <div class="skill-card-title">${s.category}</div>
+    <div class="skill-tags">${s.items.map(i => `<span class="skill-tag">${i}</span>`).join('')}</div>
+  </div>`).join('');
+
+/* EDUCATION */
+$('edu-list').innerHTML = DATA.education.map(e => `
+  <div class="edu-item">
+    <div class="edu-degree">${e.degree}</div>
+    <div class="edu-school">${e.school} · ${e.location}</div>
+    <div class="edu-meta">${e.period}</div>
+  </div>`).join('');
+
+$('cert-list').innerHTML = DATA.certifications.map(c => `
+  <div class="cert-item">
+    <div class="cert-name">${c.name}</div>
+    <div class="cert-issuer">${c.issuer}</div>
+    ${c.grade ? `<div><span class="cert-grade">${c.grade}</span></div>` : ''}
+  </div>`).join('');
+
+
+/* CONTACT */
+$('contact-h2').textContent = `Let's connect, ${DATA.name.split(' ')[0]}.`;
+let clinks = `<a class="contact-link cl-email" href="mailto:${DATA.email}">${svgIcon('email')} Email me</a>`;
+if (DATA.linkedin) clinks += `<a class="contact-link cl-outline" href="${DATA.linkedin}" target="_blank">${svgIcon('linkedin')} LinkedIn</a>`;
+if (DATA.github)   clinks += `<a class="contact-link cl-outline" href="${DATA.github}" target="_blank">${svgIcon('github')} GitHub</a>`;
+if (DATA.medium)   clinks += `<a class="contact-link cl-outline" href="${DATA.medium}" target="_blank">${svgIcon('medium')} Medium</a>`;
+if (DATA.resume)   clinks += `<a class="contact-link cl-outline" href="${DATA.resume}" target="_blank">${svgIcon('resume')} Download CV</a>`;
+$('contact-links').innerHTML = clinks;
+
+/* FOOTER */
+$('footer-copy').textContent = `© ${new Date().getFullYear()} ${DATA.name}`;
+
+/* SMOOTH SCROLL */
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', e => {
+    const t = document.querySelector(a.getAttribute('href'));
+    if (t) { e.preventDefault(); t.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+  });
+});
+</script>
+</body>
+</html>
